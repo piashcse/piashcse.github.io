@@ -1097,8 +1097,9 @@ header .oss-hero-stat span {
 }
 
 #opensource {
-   background: #1b1b1b;
-   background-image: radial-gradient(circle at 50% 0, rgba(17, 171, 176, 0.12), rgba(27, 27, 27, 0) 55%);
+   background: #eef5f5;
+   background-image: radial-gradient(circle at 50% 0, rgba(17, 171, 176, 0.10), rgba(238, 245, 245, 0) 55%);
+   border-top: 1px solid #dde8e8;
    padding-top: 90px;
    padding-bottom: 76px;
 }
@@ -1107,7 +1108,7 @@ header .oss-hero-stat span {
    text-transform: uppercase;
    letter-spacing: 3px;
    text-align: center;
-   color: #fff;
+   color: #2b2b2b;
    margin-bottom: 22px;
 }
 #opensource h1 span {
@@ -1117,11 +1118,11 @@ header .oss-hero-stat span {
 #opensource .oss-intro {
    max-width: 760px;
    margin: 0 auto 46px auto;
-   font: 16px/30px 'opensans-light', sans-serif;
+   font: 16px/30px 'opensans-regular', sans-serif;
    text-align: center;
-   color: #9c9c9c;
+   color: #415050;
 }
-#opensource .oss-intro strong { color: #fff; }
+#opensource .oss-intro strong { color: #14201f; }
 
 .oss-grid {
    display: grid;
@@ -1131,9 +1132,10 @@ header .oss-hero-stat span {
 .oss-card {
    position: relative;
    padding: 26px 28px 24px 28px;
-   background: #242424;
-   border: 1px solid #343434;
+   background: #fff;
+   border: 1px solid #dfe8e8;
    border-radius: 4px;
+   box-shadow: 0 1px 2px rgba(43, 43, 43, .04);
 
    -webkit-transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
    -moz-transition: transform .25s ease, border-color .25s ease, box-shadow .25s ease;
@@ -1143,7 +1145,7 @@ header .oss-hero-stat span {
 .oss-card:hover {
    transform: translateY(-4px);
    border-color: #11ABB0;
-   box-shadow: 0 16px 34px rgba(0, 0, 0, .38);
+   box-shadow: 0 14px 30px rgba(43, 43, 43, .13);
 }
 .oss-card-head {
    display: flex;
@@ -1154,18 +1156,19 @@ header .oss-hero-stat span {
    display: inline-block;
    margin-right: 10px;
    font-size: 19px;
-   color: #11ABB0;
+   color: #0F9095;
 }
 .oss-card h3 {
    margin: 0;
    font: 19px/25px 'opensans-bold', sans-serif;
-   color: #fff;
+   color: #2b2b2b;
 }
 .oss-card p {
    margin-bottom: 16px;
-   font: 14px/24px 'opensans-light', sans-serif;
-   color: #a3a3a3;
+   font: 14px/26px 'opensans-regular', sans-serif;
+   color: #3d4a4a;
 }
+.oss-card:hover p { color: #2f3c3c; }
 .oss-meta {
    display: flex;
    flex-wrap: wrap;
@@ -1176,40 +1179,49 @@ header .oss-hero-stat span {
 .oss-stat {
    display: inline-block;
    padding: 3px 9px;
-   border: 1px solid #3d3d3d;
+   border: 1px solid #dce5e5;
    border-radius: 3px;
-   background: #2d2d2d;
+   background: #f2f6f6;
    font: 11px/16px 'opensans-bold', sans-serif;
-   color: #fff;
+   color: #2b2b2b;
 }
 .oss-stat i { margin-right: 4px; }
-.oss-stat .fa-star { color: #F5C518; }
-.oss-stat .fa-code-fork { color: #11ABB0; }
+.oss-stat .fa-star {
+   color: #FFAD00;
+   font-size: 12px;
+   text-shadow: 0 0 7px rgba(255, 173, 0, .55);
+}
+.oss-stat-star {
+   background: #fff8e6;
+   border-color: #f1dca4;
+}
+.oss-stat .fa-code-fork { color: #0F9095; }
 .oss-tag {
    display: inline-block;
    padding: 3px 9px;
-   border: 1px solid rgba(17, 171, 176, .4);
+   border: 1px solid rgba(11, 118, 122, .35);
    border-radius: 3px;
+   background: #f1fafa;
    font: 10px/16px 'opensans-semibold', sans-serif;
    text-transform: uppercase;
    letter-spacing: 1px;
-   color: #6fc9cc;
+   color: #0B767A;
 }
 .oss-featured {
    display: inline-block;
    margin: 0 0 14px 0;
    padding: 5px 10px;
    border-radius: 3px;
-   background: rgba(17, 171, 176, .12);
-   border: 1px solid rgba(17, 171, 176, .45);
+   background: #e9f8f8;
+   border: 1px solid rgba(11, 118, 122, .4);
    font: 10px/14px 'opensans-bold', sans-serif;
    text-transform: uppercase;
    letter-spacing: 1px;
-   color: #6fc9cc;
+   color: #0B767A;
 }
 .oss-featured i {
    margin-right: 5px;
-   color: #F5C518;
+   color: #C98A00;
 }
 .oss-links a {
    display: inline-block;
@@ -1217,9 +1229,9 @@ header .oss-hero-stat span {
    font: 11px/16px 'opensans-bold', sans-serif;
    text-transform: uppercase;
    letter-spacing: 1.5px;
-   color: #fff;
+   color: #2b2b2b;
 }
-.oss-links a:hover { color: #11ABB0; }
+.oss-links a:hover { color: #0B767A; }
 .oss-links a i {
    margin-left: 4px;
    font-size: 11px;
